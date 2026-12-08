@@ -1,0 +1,5 @@
+# 本地自测/开发依赖（Docker 镜像只安装 requirements.txt）
+-r requirements.txt
+httpx==0.29.0
+pytest==8.3.4
+PyYAML==6.0.2

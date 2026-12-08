@@ -1,0 +1,29 @@
+{
+  "schema": "proof-calibration-table/v1",
+  "paper_type": "coated",
+  "version": "COATED-2026.12.01-R1",
+  "steps": 16,
+  "unit": "gray-level-0..255",
+  "values": [
+    0,
+    16,
+    32,
+    48,
+    64,
+    80,
+    96,
+    112,
+    128,
+    144,
+    160,
+    176,
+    192,
+    208,
+    224,
+    255
+  ],
+  "paper_name": "铜版纸（高光涂布）",
+  "source": "seed-sample",
+  "note": "出厂样表：16 级色阶，近似线性递推，用于铜版纸打样校准",
+  "checksum": "sha256:69c71c1efb4fab073211eb8cff53aee768e2b4037fe7ac63d406aa9f2c0b62e5"
+}

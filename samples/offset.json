@@ -1,0 +1,29 @@
+{
+  "schema": "proof-calibration-table/v1",
+  "paper_type": "offset",
+  "version": "OFFSET-2026.12.01-R1",
+  "steps": 16,
+  "unit": "gray-level-0..255",
+  "values": [
+    0,
+    8,
+    18,
+    30,
+    44,
+    60,
+    78,
+    98,
+    120,
+    144,
+    170,
+    198,
+    220,
+    236,
+    247,
+    255
+  ],
+  "paper_name": "双胶纸（未涂布）",
+  "source": "seed-sample",
+  "note": "出厂样表：16 级色阶，暗部加密曲线，用于双胶纸打样校准",
+  "checksum": "sha256:3af5b19a66f969672460056f5d5c472b9661145fa509b85121ba5d2d57f9b371"
+}

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# 运行期数据（样表在 samples/ 入库；运行时 good/staging/locks 等不入库）
+var/
+*.log
+
+# 编辑器/系统
+.DS_Store
+.idea/
+.vscode/

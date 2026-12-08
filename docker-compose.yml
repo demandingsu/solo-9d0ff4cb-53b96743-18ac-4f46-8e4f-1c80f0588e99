@@ -1,0 +1,25 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: calib-table-service:1.0.0
+    container_name: calib-table-api
+    ports:
+      - "8000:8000"
+    volumes:
+      # 宿主机 ./var/data 与容器 /data 共享：good 旧表、staging 半份表、
+      # locks 锁文件、control 控制文件、events 流水都落在这里。
+      - ./var/data:/data
+    environment:
+      CALIB_DATA_DIR: /data
+      CALIB_SAMPLES_DIR: /app/samples
+      CALIB_POLL_INTERVAL: "1.0"
+      CALIB_PROC_ROOT: /proc
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; r=urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=2); sys.exit(0 if r.status==200 else 1)"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 8s
